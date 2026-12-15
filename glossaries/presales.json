@@ -1,0 +1,20 @@
+{
+  "role": "프리세일즈",
+  "updatedAt": "2026-12-15",
+  "terms": [
+    {"term": "RFP", "boost": 5, "misheard": ["알에프피", "아르에프피"], "description": "제안요청서. 고객이 요구사항과 평가 기준을 적어 보내는 문서"},
+    {"term": "BMT", "boost": 4, "misheard": ["비엠티", "비엔티"], "description": "벤치마크 테스트. 후보 제품을 같은 조건에서 비교 시험"},
+    {"term": "PoC", "boost": 4, "misheard": ["피오씨", "포크", "피오시"], "description": "개념 검증. 고객 환경에서 핵심 기능이 되는지 짧게 증명"},
+    {"term": "BANT", "boost": 4, "misheard": ["밴트", "반트"], "description": "예산·결정권자·필요·시기로 영업 기회를 판단하는 기준"},
+    {"term": "SOW", "boost": 3, "misheard": ["에스오더블유", "소우"], "description": "작업 범위 기술서. 무엇을 어디까지 해 주는지 정한 문서"},
+    {"term": "WBS", "boost": 3, "misheard": ["더블유비에스", "더블비에스"], "description": "작업 분류 체계. 일정을 작업 단위로 쪼갠 표"},
+    {"term": "TCO", "boost": 3, "misheard": ["티씨오", "티시오"], "description": "총소유비용. 도입비와 운영·유지보수비를 합친 비용"},
+    {"term": "ROI", "boost": 3, "misheard": ["알오아이", "로이"], "description": "투자 대비 효과"},
+    {"term": "SLA", "boost": 3, "misheard": ["에스엘에이", "에스엘레이"], "description": "서비스 수준 협약. 가용률·장애 대응 시간 같은 약속"},
+    {"term": "RFI", "boost": 2, "misheard": ["알에프아이"], "description": "정보요청서. RFP 전에 업체 정보를 모을 때 보냄"},
+    {"term": "숏리스트", "boost": 2, "misheard": ["쇼트리스트", "숏 리스트"], "description": "최종 후보로 좁힌 업체 목록"},
+    {"term": "레퍼런스", "boost": 2, "misheard": ["래퍼런스"], "description": "비슷한 고객에게 납품한 사례"},
+    {"term": "킥오프", "boost": 1, "misheard": ["킥 오프"], "description": "사업 착수 회의"},
+    {"term": "유지보수", "boost": 1, "misheard": ["유지 보수"], "description": "구축 뒤 운영 지원 계약"}
+  ]
+}

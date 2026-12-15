@@ -1,0 +1,5 @@
+{
+  "roles": [
+    {"id": "presales", "name": "프리세일즈", "file": "glossaries/presales.json"}
+  ]
+}
