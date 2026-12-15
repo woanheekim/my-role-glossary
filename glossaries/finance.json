@@ -1,0 +1,123 @@
+{
+  "role": "재무",
+  "updatedAt": "2026-12-15",
+  "terms": [
+    {
+      "term": "예산",
+      "boost": 5,
+      "misheard": [
+        "예 산"
+      ],
+      "description": ""
+    },
+    {
+      "term": "결산",
+      "boost": 5,
+      "misheard": [
+        "결 산"
+      ],
+      "description": "기간 회계 마감"
+    },
+    {
+      "term": "손익계산서",
+      "boost": 4,
+      "misheard": [
+        "P&L",
+        "피앤엘"
+      ],
+      "description": ""
+    },
+    {
+      "term": "현금흐름",
+      "boost": 4,
+      "misheard": [
+        "캐시플로",
+        "캐시 플로우"
+      ],
+      "description": ""
+    },
+    {
+      "term": "매출채권",
+      "boost": 4,
+      "misheard": [
+        "매출 채권"
+      ],
+      "description": "받을 돈"
+    },
+    {
+      "term": "감가상각",
+      "boost": 4,
+      "misheard": [
+        "감가 상각"
+      ],
+      "description": ""
+    },
+    {
+      "term": "CAPEX",
+      "boost": 3,
+      "misheard": [
+        "캐펙스",
+        "캐팩스"
+      ],
+      "description": "설비 투자 비용"
+    },
+    {
+      "term": "OPEX",
+      "boost": 3,
+      "misheard": [
+        "오펙스",
+        "오팩스"
+      ],
+      "description": "운영 비용"
+    },
+    {
+      "term": "부가세",
+      "boost": 3,
+      "misheard": [
+        "부가가치세"
+      ],
+      "description": ""
+    },
+    {
+      "term": "세금계산서",
+      "boost": 3,
+      "misheard": [
+        "세금 계산서"
+      ],
+      "description": ""
+    },
+    {
+      "term": "EBITDA",
+      "boost": 3,
+      "misheard": [
+        "에비타",
+        "이비타"
+      ],
+      "description": "이자·세금·감가상각 전 이익"
+    },
+    {
+      "term": "원가",
+      "boost": 3,
+      "misheard": [
+        "원 가"
+      ],
+      "description": ""
+    },
+    {
+      "term": "법인카드",
+      "boost": 2,
+      "misheard": [
+        "법카"
+      ],
+      "description": ""
+    },
+    {
+      "term": "ERP",
+      "boost": 2,
+      "misheard": [
+        "이알피"
+      ],
+      "description": "전사 자원 관리 시스템"
+    }
+  ]
+}

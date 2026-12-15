@@ -1,0 +1,105 @@
+{
+  "role": "PM",
+  "updatedAt": "2026-12-15",
+  "terms": [
+    {
+      "term": "WBS",
+      "boost": 5,
+      "misheard": [
+        "더블유비에스"
+      ],
+      "description": "작업 분류 체계"
+    },
+    {
+      "term": "마일스톤",
+      "boost": 5,
+      "misheard": [
+        "마일 스톤"
+      ],
+      "description": "중간 목표 시점"
+    },
+    {
+      "term": "일정 지연",
+      "boost": 4,
+      "misheard": [
+        "딜레이"
+      ],
+      "description": ""
+    },
+    {
+      "term": "리스크",
+      "boost": 4,
+      "misheard": [
+        "리스 크"
+      ],
+      "description": ""
+    },
+    {
+      "term": "이슈",
+      "boost": 3,
+      "misheard": [
+        "이 슈"
+      ],
+      "description": ""
+    },
+    {
+      "term": "산출물",
+      "boost": 4,
+      "misheard": [
+        "산 출물"
+      ],
+      "description": "단계별 제출 문서"
+    },
+    {
+      "term": "착수 보고",
+      "boost": 3,
+      "misheard": [
+        "착수보고",
+        "킥오프"
+      ],
+      "description": ""
+    },
+    {
+      "term": "중간 보고",
+      "boost": 3,
+      "misheard": [
+        "중간보고"
+      ],
+      "description": ""
+    },
+    {
+      "term": "검수",
+      "boost": 4,
+      "misheard": [
+        "검 수"
+      ],
+      "description": "결과물 인수 확인"
+    },
+    {
+      "term": "SOW",
+      "boost": 3,
+      "misheard": [
+        "에스오더블유",
+        "소우"
+      ],
+      "description": "작업 범위 기술서"
+    },
+    {
+      "term": "변경 요청",
+      "boost": 3,
+      "misheard": [
+        "CR",
+        "씨알"
+      ],
+      "description": "범위·일정 변경 요청"
+    },
+    {
+      "term": "간트 차트",
+      "boost": 2,
+      "misheard": [
+        "간트차트"
+      ],
+      "description": ""
+    }
+  ]
+}

@@ -1,5 +1,49 @@
 {
   "roles": [
-    {"id": "presales", "name": "프리세일즈", "file": "glossaries/presales.json"}
+    {
+      "id": "presales",
+      "name": "프리세일즈",
+      "file": "glossaries/presales.json"
+    },
+    {
+      "id": "hr",
+      "name": "인사",
+      "file": "glossaries/hr.json"
+    },
+    {
+      "id": "infra",
+      "name": "인프라",
+      "file": "glossaries/infra.json"
+    },
+    {
+      "id": "finance",
+      "name": "재무",
+      "file": "glossaries/finance.json"
+    },
+    {
+      "id": "ga",
+      "name": "총무",
+      "file": "glossaries/ga.json"
+    },
+    {
+      "id": "dev",
+      "name": "개발",
+      "file": "glossaries/dev.json"
+    },
+    {
+      "id": "pm",
+      "name": "PM",
+      "file": "glossaries/pm.json"
+    },
+    {
+      "id": "security",
+      "name": "보안",
+      "file": "glossaries/security.json"
+    },
+    {
+      "id": "marketing",
+      "name": "마케팅",
+      "file": "glossaries/marketing.json"
+    }
   ]
 }

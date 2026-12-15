@@ -1,0 +1,115 @@
+{
+  "role": "인사",
+  "updatedAt": "2026-12-15",
+  "terms": [
+    {
+      "term": "평가 보상",
+      "boost": 5,
+      "misheard": [
+        "평가보상"
+      ],
+      "description": "성과 평가 결과에 따른 연봉·성과급 결정"
+    },
+    {
+      "term": "KPI",
+      "boost": 5,
+      "misheard": [
+        "케이피아이"
+      ],
+      "description": "핵심 성과 지표"
+    },
+    {
+      "term": "OKR",
+      "boost": 4,
+      "misheard": [
+        "오케이알",
+        "오케알"
+      ],
+      "description": "목표와 핵심 결과"
+    },
+    {
+      "term": "온보딩",
+      "boost": 4,
+      "misheard": [
+        "온 보딩",
+        "온보딩크"
+      ],
+      "description": "신규 입사자 적응 과정"
+    },
+    {
+      "term": "TO",
+      "boost": 4,
+      "misheard": [
+        "티오"
+      ],
+      "description": "정원. 뽑을 수 있는 인원"
+    },
+    {
+      "term": "수습",
+      "boost": 3,
+      "misheard": [
+        "수습기간"
+      ],
+      "description": "입사 초기 평가 기간"
+    },
+    {
+      "term": "연차",
+      "boost": 3,
+      "misheard": [
+        "연차휴가"
+      ],
+      "description": "연차 유급휴가"
+    },
+    {
+      "term": "4대 보험",
+      "boost": 3,
+      "misheard": [
+        "사대보험",
+        "4대보험"
+      ],
+      "description": "국민연금·건강·고용·산재 보험"
+    },
+    {
+      "term": "근로계약서",
+      "boost": 3,
+      "misheard": [
+        "근로 계약서"
+      ],
+      "description": ""
+    },
+    {
+      "term": "HRIS",
+      "boost": 3,
+      "misheard": [
+        "에이치알아이에스"
+      ],
+      "description": "인사 정보 시스템"
+    },
+    {
+      "term": "직무기술서",
+      "boost": 2,
+      "misheard": [
+        "JD",
+        "제이디"
+      ],
+      "description": "직무 내용과 자격 요건 문서"
+    },
+    {
+      "term": "퇴직연금",
+      "boost": 2,
+      "misheard": [
+        "DC형",
+        "DB형"
+      ],
+      "description": ""
+    },
+    {
+      "term": "레퍼런스 체크",
+      "boost": 2,
+      "misheard": [
+        "평판 조회"
+      ],
+      "description": "지원자 평판 확인"
+    }
+  ]
+}

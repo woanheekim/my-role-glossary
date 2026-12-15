@@ -1,0 +1,105 @@
+{
+  "role": "마케팅",
+  "updatedAt": "2026-12-15",
+  "terms": [
+    {
+      "term": "캠페인",
+      "boost": 5,
+      "misheard": [
+        "캠페 인"
+      ],
+      "description": ""
+    },
+    {
+      "term": "전환율",
+      "boost": 5,
+      "misheard": [
+        "전환 율",
+        "CVR"
+      ],
+      "description": ""
+    },
+    {
+      "term": "CTR",
+      "boost": 4,
+      "misheard": [
+        "씨티알"
+      ],
+      "description": "클릭률"
+    },
+    {
+      "term": "ROAS",
+      "boost": 4,
+      "misheard": [
+        "로아스",
+        "로우스"
+      ],
+      "description": "광고비 대비 매출"
+    },
+    {
+      "term": "리드",
+      "boost": 4,
+      "misheard": [
+        "리 드"
+      ],
+      "description": "잠재 고객"
+    },
+    {
+      "term": "퍼널",
+      "boost": 4,
+      "misheard": [
+        "퍼 널",
+        "깔때기"
+      ],
+      "description": "고객 전환 단계"
+    },
+    {
+      "term": "SEO",
+      "boost": 3,
+      "misheard": [
+        "에스이오"
+      ],
+      "description": "검색 최적화"
+    },
+    {
+      "term": "브랜딩",
+      "boost": 3,
+      "misheard": [
+        "브랜 딩"
+      ],
+      "description": ""
+    },
+    {
+      "term": "타깃",
+      "boost": 3,
+      "misheard": [
+        "타겟"
+      ],
+      "description": ""
+    },
+    {
+      "term": "보도자료",
+      "boost": 3,
+      "misheard": [
+        "보도 자료"
+      ],
+      "description": ""
+    },
+    {
+      "term": "CRM",
+      "boost": 3,
+      "misheard": [
+        "씨알엠"
+      ],
+      "description": "고객 관계 관리"
+    },
+    {
+      "term": "인플루언서",
+      "boost": 2,
+      "misheard": [
+        "인플루 언서"
+      ],
+      "description": ""
+    }
+  ]
+}

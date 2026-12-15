@@ -1,0 +1,124 @@
+{
+  "role": "인프라",
+  "updatedAt": "2026-12-15",
+  "terms": [
+    {
+      "term": "VM",
+      "boost": 4,
+      "misheard": [
+        "브이엠"
+      ],
+      "description": "가상 머신"
+    },
+    {
+      "term": "쿠버네티스",
+      "boost": 5,
+      "misheard": [
+        "쿠버네티즈",
+        "쿠베",
+        "K8s",
+        "케이에이츠"
+      ],
+      "description": "컨테이너 운영 플랫폼"
+    },
+    {
+      "term": "이중화",
+      "boost": 5,
+      "misheard": [
+        "2중화",
+        "이중 화"
+      ],
+      "description": "장애 대비 두 벌 구성"
+    },
+    {
+      "term": "DR",
+      "boost": 4,
+      "misheard": [
+        "디알"
+      ],
+      "description": "재해 복구"
+    },
+    {
+      "term": "방화벽",
+      "boost": 4,
+      "misheard": [
+        "방화 벽"
+      ],
+      "description": ""
+    },
+    {
+      "term": "로드밸런서",
+      "boost": 4,
+      "misheard": [
+        "로드 밸런서",
+        "엘비",
+        "L4"
+      ],
+      "description": "트래픽 분산 장비"
+    },
+    {
+      "term": "VPN",
+      "boost": 3,
+      "misheard": [
+        "브이피엔"
+      ],
+      "description": ""
+    },
+    {
+      "term": "IDC",
+      "boost": 3,
+      "misheard": [
+        "아이디씨"
+      ],
+      "description": "데이터센터"
+    },
+    {
+      "term": "백업",
+      "boost": 3,
+      "misheard": [
+        "벡업"
+      ],
+      "description": ""
+    },
+    {
+      "term": "모니터링",
+      "boost": 3,
+      "misheard": [
+        "모니터 링"
+      ],
+      "description": ""
+    },
+    {
+      "term": "패치",
+      "boost": 3,
+      "misheard": [
+        "팻치"
+      ],
+      "description": "보안·버그 수정 적용"
+    },
+    {
+      "term": "RTO",
+      "boost": 3,
+      "misheard": [
+        "알티오"
+      ],
+      "description": "복구 목표 시간"
+    },
+    {
+      "term": "RPO",
+      "boost": 3,
+      "misheard": [
+        "알피오"
+      ],
+      "description": "복구 목표 시점"
+    },
+    {
+      "term": "AWS",
+      "boost": 3,
+      "misheard": [
+        "에이더블유에스"
+      ],
+      "description": ""
+    }
+  ]
+}

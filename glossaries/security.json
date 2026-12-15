@@ -1,0 +1,104 @@
+{
+  "role": "보안",
+  "updatedAt": "2026-12-15",
+  "terms": [
+    {
+      "term": "취약점",
+      "boost": 5,
+      "misheard": [
+        "취약 점"
+      ],
+      "description": ""
+    },
+    {
+      "term": "모의해킹",
+      "boost": 4,
+      "misheard": [
+        "모의 해킹"
+      ],
+      "description": ""
+    },
+    {
+      "term": "개인정보",
+      "boost": 5,
+      "misheard": [
+        "개인 정보"
+      ],
+      "description": ""
+    },
+    {
+      "term": "ISMS",
+      "boost": 4,
+      "misheard": [
+        "아이에스엠에스",
+        "이즘스"
+      ],
+      "description": "정보보호 관리체계 인증"
+    },
+    {
+      "term": "접근 권한",
+      "boost": 4,
+      "misheard": [
+        "접근권한"
+      ],
+      "description": ""
+    },
+    {
+      "term": "MFA",
+      "boost": 3,
+      "misheard": [
+        "엠에프에이",
+        "다중 인증"
+      ],
+      "description": ""
+    },
+    {
+      "term": "암호화",
+      "boost": 3,
+      "misheard": [
+        "암호 화"
+      ],
+      "description": ""
+    },
+    {
+      "term": "로그",
+      "boost": 3,
+      "misheard": [
+        "로 그"
+      ],
+      "description": ""
+    },
+    {
+      "term": "랜섬웨어",
+      "boost": 3,
+      "misheard": [
+        "랜섬 웨어"
+      ],
+      "description": ""
+    },
+    {
+      "term": "피싱",
+      "boost": 3,
+      "misheard": [
+        "피 싱"
+      ],
+      "description": ""
+    },
+    {
+      "term": "DLP",
+      "boost": 3,
+      "misheard": [
+        "디엘피"
+      ],
+      "description": "정보 유출 방지"
+    },
+    {
+      "term": "보안 점검",
+      "boost": 3,
+      "misheard": [
+        "보안점검"
+      ],
+      "description": ""
+    }
+  ]
+}

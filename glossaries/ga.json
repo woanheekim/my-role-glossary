@@ -1,0 +1,105 @@
+{
+  "role": "총무",
+  "updatedAt": "2026-12-15",
+  "terms": [
+    {
+      "term": "비품",
+      "boost": 4,
+      "misheard": [
+        "비 품"
+      ],
+      "description": ""
+    },
+    {
+      "term": "자산 관리",
+      "boost": 4,
+      "misheard": [
+        "자산관리"
+      ],
+      "description": "회사 자산 대장 관리"
+    },
+    {
+      "term": "시설 관리",
+      "boost": 4,
+      "misheard": [
+        "시설관리",
+        "FM"
+      ],
+      "description": ""
+    },
+    {
+      "term": "계약 갱신",
+      "boost": 3,
+      "misheard": [
+        "계약갱신"
+      ],
+      "description": ""
+    },
+    {
+      "term": "임차",
+      "boost": 3,
+      "misheard": [
+        "임 차"
+      ],
+      "description": "사무실 임대차"
+    },
+    {
+      "term": "법인차량",
+      "boost": 3,
+      "misheard": [
+        "법인 차량"
+      ],
+      "description": ""
+    },
+    {
+      "term": "복리후생",
+      "boost": 3,
+      "misheard": [
+        "복리 후생"
+      ],
+      "description": ""
+    },
+    {
+      "term": "경조사",
+      "boost": 3,
+      "misheard": [
+        "경조 사"
+      ],
+      "description": ""
+    },
+    {
+      "term": "문서 수발",
+      "boost": 2,
+      "misheard": [
+        "문서수발"
+      ],
+      "description": "우편·공문 접수·발송"
+    },
+    {
+      "term": "보안 출입",
+      "boost": 2,
+      "misheard": [
+        "출입 카드",
+        "출입증"
+      ],
+      "description": ""
+    },
+    {
+      "term": "소방 점검",
+      "boost": 2,
+      "misheard": [
+        "소방점검"
+      ],
+      "description": ""
+    },
+    {
+      "term": "구매 요청",
+      "boost": 3,
+      "misheard": [
+        "구매요청",
+        "PR"
+      ],
+      "description": ""
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "role": "개발",
+  "updatedAt": "2026-12-15",
+  "terms": [
+    {
+      "term": "API",
+      "boost": 5,
+      "misheard": [
+        "에이피아이",
+        "에피아이"
+      ],
+      "description": ""
+    },
+    {
+      "term": "배포",
+      "boost": 5,
+      "misheard": [
+        "배 포",
+        "디플로이"
+      ],
+      "description": ""
+    },
+    {
+      "term": "CI/CD",
+      "boost": 4,
+      "misheard": [
+        "씨아이씨디",
+        "씨아이 씨디"
+      ],
+      "description": "자동 빌드·배포"
+    },
+    {
+      "term": "깃허브",
+      "boost": 4,
+      "misheard": [
+        "기트허브",
+        "깃헙"
+      ],
+      "description": ""
+    },
+    {
+      "term": "PR",
+      "boost": 4,
+      "misheard": [
+        "피알",
+        "풀리퀘"
+      ],
+      "description": "코드 반영 요청"
+    },
+    {
+      "term": "리팩터링",
+      "boost": 3,
+      "misheard": [
+        "리팩토링"
+      ],
+      "description": ""
+    },
+    {
+      "term": "스프린트",
+      "boost": 3,
+      "misheard": [
+        "스프린 트"
+      ],
+      "description": ""
+    },
+    {
+      "term": "QA",
+      "boost": 3,
+      "misheard": [
+        "큐에이"
+      ],
+      "description": "품질 검사"
+    },
+    {
+      "term": "핫픽스",
+      "boost": 3,
+      "misheard": [
+        "핫 픽스"
+      ],
+      "description": "긴급 수정"
+    },
+    {
+      "term": "프론트엔드",
+      "boost": 3,
+      "misheard": [
+        "프런트엔드",
+        "프론트"
+      ],
+      "description": ""
+    },
+    {
+      "term": "백엔드",
+      "boost": 3,
+      "misheard": [
+        "백 엔드"
+      ],
+      "description": ""
+    },
+    {
+      "term": "DB",
+      "boost": 3,
+      "misheard": [
+        "디비"
+      ],
+      "description": "데이터베이스"
+    }
+  ]
+}
